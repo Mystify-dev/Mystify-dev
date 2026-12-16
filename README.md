@@ -18,17 +18,23 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20work-2EA44F?style=flat-square&logo=githubsponsors&logoColor=white" alt="Open to work">
 </p>
 
-**Mérida, Yucatán, México** · **Open to work / Software Engineering Intern**
+<p>
+  <a href="./README.es.md">
+    <img src="https://img.shields.io/badge/Leer_en-Español-orange?style=flat-square" alt="Leer en Español">
+  </a>
+</p>
+
+**Mérida, Yucatán, Mexico** · **Open to work / Software Engineering Intern**
 
 </div>
 
 ---
 
-## 👋 Sobre mí
+## 👋 About Me
 
-Estudiante de Ingeniería de Software en la Universidad Autónoma de Yucatán (UADY) y desarrollador Full-Stack. Me especializo en construir aplicaciones web y móviles escalables, APIs REST en tiempo real, automatización con Docker/CI-CD e infraestructura en la nube. Mi participación en competencias de ciberseguridad (CTF) ha fortalecido mi enfoque en arquitectura limpia y seguridad.
+I’m a Software Engineering student at the Autonomous University of Yucatán (UADY) and a Full-Stack Developer. I specialize in building scalable web and mobile applications, real-time REST APIs, Docker/CI-CD automation, and cloud infrastructure. Competing in cybersecurity (CTF) events has strengthened my focus on clean architecture and security.
 
-Cuando no estoy programando, me encuentras administrando servidores dedicados, haciendo astrofotografía o jugando Valorant y Minecraft.
+When I’m not coding, you’ll find me managing dedicated servers, doing astrophotography, or playing Valorant and Minecraft.
 
 ---
 
@@ -56,30 +62,30 @@ Cuando no estoy programando, me encuentras administrando servidores dedicados, h
 
 ### ASPV Claims Management Ecosystem (Web & Mobile Platform)
 
-Plataforma integral web y móvil para la gestión operativa y financiera de siniestros vehiculares en tiempo real.
+An integrated web and mobile platform for the real-time operational and financial management of vehicle claims.
 
 **Stack:**
 
 ![Project Stack](https://skillicons.dev/icons?i=react,nodejs,express,mysql,cloudflare,docker)
 
-- Rastreo GPS en vivo y comunicación instantánea mediante WebSockets (Socket.IO).
-- Almacenamiento seguro de expedientes y evidencias en la nube con Cloudflare R2.
-- Control de acceso basado en roles (RBAC), cálculo automatizado de penalizaciones y exportación dinámica de reportes de cobranza.
+- Live GPS tracking and instant communication through WebSockets (Socket.IO).
+- Secure cloud storage for case files and evidence with Cloudflare R2.
+- Role-based access control (RBAC), automated penalty calculations, and dynamic export of collection reports.
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mystify-dev&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="GitHub Stats de Mystify-dev">
-  <img height="180" src="https://github-readme-streak-stats.demolab.com?user=Mystify-dev&theme=dark&hide_border=true" alt="GitHub Streak de Mystify-dev">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mystify-dev&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="GitHub Stats for Mystify-dev">
+  <img height="180" src="https://streak-stats.demolab.com?user=Mystify-dev&theme=dark&hide_border=true" alt="GitHub Streak for Mystify-dev">
 </div>
 
 ---
 
-## 🏆 Logros
+## 🏆 Achievements
 
-| Logro | Detalle |
+| Achievement | Details |
 |:---|:---|
 | 🥈 **2nd Place (Institutional) & 3rd Overall** | SatarCTF Cybersecurity Competition · 2026 |
 | ☁️ **Full-Stack & Cloud Infrastructure Lead** | Saatar ([satar.dev](https://satar.dev)) · 2026 |
@@ -88,7 +94,7 @@ Plataforma integral web y móvil para la gestión operativa y financiera de sini
 
 <div align="center">
 
-## 🤝 Conectemos
+## 🤝 Let’s Connect
 
 <a href="https://github.com/Mystify-dev">
   <img src="https://img.shields.io/badge/GitHub-Mystify--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: Mystify-dev">
@@ -102,6 +108,6 @@ Plataforma integral web y móvil para la gestión operativa y financiera de sini
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Mystify-dev&style=flat-square&color=6C63FF&label=PROFILE+VIEWS" alt="Profile views de Mystify-dev">
+<img src="https://komarev.com/ghpvc/?username=Mystify-dev&style=flat-square&color=6C63FF&label=PROFILE+VIEWS" alt="Profile views for Mystify-dev">
 
 </div>
